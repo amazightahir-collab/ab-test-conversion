@@ -2,6 +2,8 @@
 
 > **En une phrase :** sur 1 000 utilisateurs, la variante B ne fait pas mieux que la variante A (12,3 % contre 12,5 % de conversion, p ≈ 0,55). Il n'y a donc aucune raison de la déployer.
 
+> 📓 **[Voir le notebook complet](https://nbviewer.org/github/amazightahir-collab/ab-test-conversion/blob/main/ab_test_conversion.ipynb)** (si l'aperçu GitHub ne s'affiche pas)
+
 ## 1. Contexte et question métier
 Une équipe produit teste une nouvelle version (B) face à la version actuelle (A). Avant de la déployer à tous les utilisateurs, il faut vérifier si B augmente réellement le taux de conversion, ou si l'écart observé n'est que du bruit statistique.
 
